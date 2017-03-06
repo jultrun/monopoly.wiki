@@ -4,7 +4,7 @@
 | width="8%"|  board.square.street12
 | width="8%" rowspan="2"| board.square.chance
 | width="8%"| board.square.street13
-| 8%"| board.square.street14
+| "8%"| board.square.street14
 | width="8%" rowspan="2"| board.square.transport3
 | width="8%"| board.square.street15
 | width="8%"|  board.square.street16
