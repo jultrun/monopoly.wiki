@@ -1,5 +1,5 @@
 {| class="wikitable"
-| board.free_parking
+| free_parking
 | street12
 | chance
 | street13
