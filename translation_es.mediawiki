@@ -1,4 +1,4 @@
-Para añadir una nueva versión se crearan dos archivos. uno archivo de propiedades llamado <código del lugar>.lang para los nombres de los elementos del juego y otro <código del lugar>.lua para las funciones de las cartas que se sacan al caer en sus respectivas casillas.
+Para añadir una nueva versión se crearan dos archivos. uno archivo de propiedades llamado "código del lugar".lang para los nombres de los elementos del juego y otro "código del lugar".lua para las funciones de las cartas que se sacan al caer en sus respectivas casillas.
 el código del lugar para países sera su código ISO para versiones de fantasía sera el codigo de idioma seguido del nombre completo del lugar   
 =propiedades= 
 el archivo se encuentra en la carpeta lang contiene los nombres y valores de los elementos del juego
