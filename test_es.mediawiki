@@ -12,7 +12,7 @@
 | to_jail.name
 |-
 | street11
-! rowspan="9" colspan="9"  | ==monopoly==
+! rowspan="19" colspan="9"  | ==monopoly==
 | street18
 |-
 | street10
