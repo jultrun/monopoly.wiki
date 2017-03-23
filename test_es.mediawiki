@@ -1,15 +1,15 @@
 {| class="wikitable"
-! board.free_parking
-! board.square.street12
-! board.square.chance
-! board.square.street13
-! board.square.street14
-! board.square.transport3
-! board.square.street15
-! board.square.street16
-! board.square.public_service2
-! board.square.street17
-! board.square.to_jail.name
+| board.free_parking
+| board.square.street12
+| board.square.chance
+| board.square.street13
+| board.square.street14
+| board.square.transport3
+| board.square.street15
+| board.square.street16
+| board.square.public_service2
+| board.square.street17
+| board.square.to_jail.name
 |-
 | board.square.street11
 | rowspan="9" colspan="9" | monopoly
