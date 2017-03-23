@@ -6,7 +6,8 @@ el archivo se encuentra en la carpeta lang contiene los nombres y valores de los
 ==tablero==
 inician por board seguido de la parte del tablero a la que hacen referencia como square(casilla),carts(cartas)
 ===casillas===
-el punto de partida se encuentra en esquina inferior derecha y se sigue en contra de las manecillas del reloj
+Se encuentran como board.square."nombre de la casilla"."propiedad".
+Los nombres de las casilla se pueden ver en la siguiente tabla,el punto de partida se encuentra en esquina inferior derecha y se sigue en contra de las manecillas del reloj,luego se enumeraran las propiedades para cada una
 {| class="wikitable"
 | free_parking
 | street12
@@ -60,3 +61,17 @@ el punto de partida se encuentra en esquina inferior derecha y se sigue en contr
 | street1
 | go
 |}
+*todas
+**name - es el nombre como aparece en el tablero
+*go - es el punto de partida
+**bound - es la cantidad que se le da al jugador al iniciar o pasar por ahí
+*street(numero) - son las casillas de propiedad divididas por grupos
+**price - el precio de la propiedad
+**mortgage - la hipoteca
+**rent - el alquiler
+**rent_with_(numero)house - es la renta por tener 1,2,3 4 casas
+**rent_with_hotel - es la renta por tener un hotel
+*public_service1(numero) - son los servicios públicos, todos cuestan lo mismo por lo que solo hay que poner el numero el el nombre
+*price
+*mortagage
+*rent - es el valor por que cual se multiplica
