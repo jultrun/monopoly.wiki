@@ -1,4 +1,4 @@
-{| class="wikitable"
+{|
 | board.free_parking
 | street12
 | chance
