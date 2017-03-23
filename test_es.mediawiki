@@ -1,53 +1,53 @@
 {| class="wikitable"
-! board.free_parking
-! board.square.street12
-! board.square.chance
-! board.square.street13
-! board.square.street14
-! board.square.transport3
-! board.square.street15
-! board.square.street16
-! board.square.public_service2
-! board.square.street17
-! board.square.to_jail.name
+! free_parking
+! street12
+! chance
+! street13
+! street14
+! transport3
+! street15
+! street16
+! public_service2
+! street17
+! to_jail
 |-
-| board.square.street11
+| street11
 | rowspan="9" colspan="9" style="text-align: center; font-weight: bold;" | monopoly
-| board.square.street18
+| street18
 |-
-| board.square.street10
-| board.square.street19
+| street10
+| street19
 |-
-| board.square.community_chest
-| board.square.community_chest
+| community_chest
+| community_chest
 |-
-| board.square.street9
-| board.square.street20
+| street9
+| street20
 |-
-| board.square.transport2
-| board.square.transport4
+| transport2
+| transport4
 |-
-| board.square.street8
-| board.square.chance.name
+| street8
+| chance.name
 |-
-| board.square.street7
-| board.square.street21
+| street7
+| street21
 |-
-| board.square.public_service1
-| board.square.luxury
+| public_service1
+| luxury
 |-
-| board.square.street6
-| board.square.street22
+| street6
+| street22
 |-
-| board.square.jail
-| board.square.street5
-| board.square.street4
-| board.square.chance
-| board.square.street3
-| board.square.transport1
-| board.square.income
-| board.square.street2
-| board.square.community_ches
-| board.square.street1
-| board.go
+| jail
+| street5
+| street4
+| chance
+| street3
+| transport1
+| income
+| street2
+| community_chest
+| street1
+| go
 |}
