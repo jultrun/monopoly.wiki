@@ -1,18 +1,18 @@
 {| class="wikitable"
-! free_parking
-! street12
-! chance
-! street13
-! street14
-! transport3
-! street15
-! street16
-! public_service2
-! street17
-! to_jail
+| board.free_parking
+| street12
+| chance
+| street13
+| street14
+| transport3
+| street15
+| street16
+| public_service2
+| street17
+| to_jail.name
 |-
 | street11
-| rowspan="9" colspan="9" style="text-align: center; font-weight: bold;" | monopoly
+! rowspan="9" colspan="9"  | ==monopoly==
 | street18
 |-
 | street10
@@ -47,7 +47,7 @@
 | transport1
 | income
 | street2
-| community_chest
+| community_ches
 | street1
-| go
+| board.go
 |}
