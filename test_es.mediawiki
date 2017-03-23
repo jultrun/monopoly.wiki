@@ -1,0 +1,58 @@
+{| class="wikitable"
+! 
+! style="text-align: center;" | 
+! style="text-align: right;" | 
+! 
+! s
+! 
+! 
+! 
+! 
+! 
+! 
+! 
+|-
+| 
+| rowspan="10" colspan="10" style="text-align: center; font-weight: bold;" | monopoly
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+|-
+| 
+| 
+| 
+| 
+| 
+| 
+| 
+| board.square.income
+| board.square.street2
+| board.square.community_ches
+| board.square.street1
+| board.go
+|}
